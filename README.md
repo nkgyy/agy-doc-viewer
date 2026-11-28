@@ -1,5 +1,7 @@
 # Document Viewer (`agy-doc-viewer`)
 
+**English** | [简体中文](./README.zh-CN.md)
+
 A native **Antigravity 2.0 Custom File Viewer** plugin (`com.google.antigravity/ui` `file` entrypoint) for previewing Office documents and PDFs directly in the right side pane.
 
 Click any **Word (`.docx`)**, **Excel / CSV (`.xlsx`, `.xls`, `.xlsm`, `.xlsb`, `.ods`, `.csv`, `.tsv`)**, **PDF (`.pdf`)**, or **PowerPoint (`.pptx`)** file link in a conversation or workspace file list, and Antigravity automatically opens and renders it in a right side pane tab—no standalone app window needed.
@@ -23,9 +25,16 @@ Click any **Word (`.docx`)**, **Excel / CSV (`.xlsx`, `.xls`, `.xlsm`, `.xlsb`, 
 
 ## Installation
 
-Pre-built `dist/` artifacts are committed in this repository, so no build step or `npm install` is required.
+Pre-built `dist/` artifacts are included, so no build step or `npm install` is required.
 
-### Option 1: Clone directly into Antigravity's plugins folder (Recommended)
+### Option 1: Download Release ZIP (Easiest)
+
+1. Download `agy-doc-viewer-v1.1.0.zip` from [Releases](https://github.com/nkgyy/agy-doc-viewer/releases).
+2. Extract it into your Antigravity plugins directory:
+   - **Windows**: `%USERPROFILE%\.gemini\config\plugins\doc-viewer\`
+   - **macOS / Linux**: `~/.gemini/config/plugins/doc-viewer/`
+
+### Option 2: Clone directly into Antigravity's plugins folder
 
 **Windows (PowerShell):**
 ```powershell
@@ -37,7 +46,7 @@ git clone https://github.com/nkgyy/agy-doc-viewer.git "$env:USERPROFILE\.gemini\
 git clone https://github.com/nkgyy/agy-doc-viewer.git ~/.gemini/config/plugins/doc-viewer
 ```
 
-### Option 2: Install via Antigravity CLI (`agy`)
+### Option 3: Install via Antigravity CLI (`agy`)
 
 ```bash
 git clone https://github.com/nkgyy/agy-doc-viewer.git
