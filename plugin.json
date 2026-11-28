@@ -4,5 +4,14 @@
   "displayName": "Document Viewer",
   "version": "1.1.0",
   "description": "Native Antigravity 2.0 right side-pane file viewer for Word (.docx), Excel (.xlsx/.xls/.csv), PDF (.pdf), and PowerPoint (.pptx). Click any matching file in a conversation to preview it directly in the side pane.",
+  "author": {
+    "name": "nkgyy",
+    "url": "https://github.com/nkgyy"
+  },
+  "homepage": "https://github.com/nkgyy/agy-doc-viewer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nkgyy/agy-doc-viewer"
+  },
   "logo": "assets/logo.svg"
 }
