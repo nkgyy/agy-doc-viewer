@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% margin baked in: content sits inside [14..114] -->
+  <rect x="18" y="14" width="76" height="100" rx="12" fill="url(#bg)"/>
+  <!-- Folded corner -->
+  <path d="M70 14 L94 38 L78 38 C73.6 38 70 34.4 70 30 Z" fill="#93C5FD"/>
+  <!-- Document lines -->
+  <rect x="30" y="48" width="44" height="6" rx="3" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="30" y="62" width="52" height="6" rx="3" fill="#FFFFFF" opacity="0.8"/>
+  <rect x="30" y="76" width="36" height="6" rx="3" fill="#FFFFFF" opacity="0.8"/>
+  <!-- Format badges (W / X / P) -->
+  <rect x="74" y="68" width="38" height="44" rx="10" fill="#0F172A" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="86" cy="82" r="5" fill="#60A5FA"/>
+  <circle cx="100" cy="82" r="5" fill="#34D399"/>
+  <circle cx="93" cy="96" r="5" fill="#F87171"/>
+</svg>

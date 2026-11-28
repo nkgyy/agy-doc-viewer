@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "doc-viewer",
+  "displayName": "Document Viewer",
+  "version": "1.1.0",
+  "description": "Native Antigravity 2.0 right side-pane file viewer for Word (.docx), Excel (.xlsx/.xls/.csv), PDF (.pdf), and PowerPoint (.pptx). Click any matching file in a conversation to preview it directly in the side pane.",
+  "logo": "assets/logo.svg"
+}
